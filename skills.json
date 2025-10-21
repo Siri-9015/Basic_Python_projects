@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Infosys",
+        "category": "Data Science",
+        "level": "Beginner",
+        "progress": 50
+    },
+    {
+        "name": "Progamming in java",
+        "category": "Nptel",
+        "level": "Intermediate",
+        "progress": 40
+    },
+    {
+        "name": "DevOps",
+        "category": "Cloud Interface",
+        "level": "Intermediate",
+        "progress": 48
+    },
+    {
+        "name": "Generative Ai",
+        "category": "Artificial Intelligent",
+        "level": "Beginner",
+        "progress": 58
+    }
+]
