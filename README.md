@@ -19,5 +19,6 @@ A collection of beginner-friendly Python projects to learn core programming conc
 ## Installation
 
 ```bash
+
 git clone https://github.com/Siri-9015/Basic_Python_projects.git
 cd Basic_Python_projects
